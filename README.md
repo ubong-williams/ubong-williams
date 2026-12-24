@@ -1,5 +1,5 @@
 
-![Ubong Williams - Data Analyst](github-banner.png)
+![Ubong Williams - Data Analyst](github-banner.PNG)
 
 ## Hi, I’m Ubong Williams 👋
 
