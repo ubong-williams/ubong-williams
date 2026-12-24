@@ -1,3 +1,6 @@
+
+![Ubong Williams - Data Analyst](github-banner.png)
+
 ## Hi, I’m Ubong Williams 👋
 
 ### Data Analyst | Business Intelligence
