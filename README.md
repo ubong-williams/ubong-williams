@@ -1,12 +1,12 @@
-Hi, I’m Ubong Williams 👋
+## Hi, I’m Ubong Williams 👋
 
-Data Analyst | Business Intelligence
+### Data Analyst | Business Intelligence
 
 I am a Data Analyst passionate about transforming raw data into meaningful insights that support informed business decisions.
 
 I enjoy exploring data, identifying trends, solving business problems and communicating findings through clear, interactive dashboards and reports.
 
-🛠️ Tools & Technologies
+### 🛠️ Tools & Technologies
 
 * Power BI: Dashboard Development, DAX and Data Modelling
 * Microsoft Excel: Spreadsheet Analysis, Pivot Tables and Lookup Functions
