@@ -9,12 +9,31 @@ I am a Data Analyst passionate about transforming raw data into meaningful insig
 
 I enjoy exploring data, identifying trends, solving business problems and communicating findings through clear, interactive dashboards and reports.
 
-### 🛠️ Tools & Technologies
 
-* Power BI: Dashboard Development, DAX and Data Modelling
-* Microsoft Excel: Spreadsheet Analysis, Pivot Tables and Lookup Functions
-* SQL (MySQL): Data Retrieval, Query Writing and Table Joins
-* Power Query: Data Preparation, Transformation and Cleaning
+<h3>🛠️ Tools & Technologies</h3>
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3>Power BI</h3>
+      Interactive Dashboards, DAX Measures and Data Modelling
+    </td>
+    <td width="50%">
+      <h3>Microsoft Excel</h3>
+      Spreadsheet Analysis, Pivot Tables and Lookup Functions
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>SQL (MySQL)</h3>
+      Data Retrieval, Query Writing and Table Joins
+    </td>
+    <td width="50%">
+      <h3>Power Query</h3>
+      Data Preparation, Transformation and Data Cleaning
+    </td>
+  </tr>
+</table>
 
 
 ### 📊 Featured Projects
