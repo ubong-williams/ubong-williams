@@ -13,7 +13,6 @@ I enjoy exploring data, identifying trends, solving business problems and commun
 * SQL (MySQL): Data Retrieval, Query Writing and Table Joins
 * Power Query: Data Preparation, Transformation and Cleaning
 
-📊 Featured Projects
 
 ### 📊 Featured Projects
 
@@ -26,7 +25,7 @@ An interactive Power BI financial reporting solution analysing revenue growth, p
 A retail sales analytics project exploring revenue trends, product performance, purchasing patterns and business opportunities.
 
 
-🔗 Connect With Me
+### 🔗 Connect With Me
 
 * Portfolio: https://ubong-williams.github.io/Data-Analytics-Portfolio/
 * LinkedIn: https://www.linkedin.com/in/ubong-williams-4aaab4329/
