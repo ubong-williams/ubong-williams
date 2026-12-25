@@ -49,7 +49,7 @@ A retail sales analytics project exploring revenue trends, product performance, 
 
 ### 🔗 Connect With Me
 
-* Portfolio: https://ubong-williams.github.io/Data-Analytics-Portfolio/
+* Portfolio: https://ubongwilliams.netlify.app/
 * LinkedIn: https://www.linkedin.com/in/ubong-williams-4aaab4329/
 * GitHub: https://github.com/ubong-williams
 
