@@ -38,11 +38,11 @@ I enjoy exploring data, identifying trends, solving business problems and commun
 
 ### 📊 Featured Projects
 
-**[FinSight – Financial Analytics](https://ubong-williams.github.io/Data-Analytics-Portfolio/finsight.html)**
+**[FinSight – Financial Analytics](https://ubongwilliams.netlify.app/finsight.html)**
 
 An interactive Power BI financial reporting solution analysing revenue growth, profitability, operating expenses and business performance across 2024 and 2025.
 
-**[NaijaMart – Sales Intelligence](https://ubong-williams.github.io/Data-Analytics-Portfolio/naijamart.html)**
+**[NaijaMart – Sales Intelligence](https://ubongwilliams.netlify.app/naijamart.html)**
 
 A retail sales analytics project exploring revenue trends, product performance, purchasing patterns and business opportunities.
 
